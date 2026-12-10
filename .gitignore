@@ -1,0 +1,34 @@
+# Dependencies
+node_modules/
+*/node_modules/
+
+# Build outputs
+dist/
+*/dist/
+build/
+.vercel/
+*.tsbuildinfo
+
+# Environment & Secrets
+.env
+.env.local
+.env.*.local
+*.pem
+
+# Local dev data & uploads
+data/
+uploads/
+server/data/
+server/uploads/
+
+# Logs & Coverage
+logs/
+*.log
+coverage/
+*/coverage/
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/*
+!.vscode/extensions.json
